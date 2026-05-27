@@ -1,0 +1,225 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 24px;
+    transition: all 0.4s ease;
+}
+
+/* =========================
+   LIGHT THEME
+========================= */
+
+.light-theme {
+    background:
+        linear-gradient(135deg, #e0f2fe, #f8fafc);
+
+    color: #111827;
+}
+
+/* =========================
+   DARK THEME
+========================= */
+
+.dark-theme {
+    background:
+        radial-gradient(circle at top left,
+            rgba(59,130,246,0.25),
+            transparent 30%),
+
+        radial-gradient(circle at bottom right,
+            rgba(168,85,247,0.25),
+            transparent 30%),
+
+        linear-gradient(135deg,
+            #020617,
+            #0f172a,
+            #111827);
+
+    color: #f9fafb;
+}
+
+/* =========================
+   CONTAINER
+========================= */
+
+.container {
+    width: 100%;
+    max-width: 760px;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+#theme-btn {
+    width: 100%;
+
+    padding: 14px 20px;
+    margin-bottom: 20px;
+
+    border: none;
+    border-radius: 16px;
+
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+/* Light Button */
+.light-theme #theme-btn {
+    background: #111827;
+    color: white;
+}
+
+/* Dark Button */
+.dark-theme #theme-btn {
+    background: linear-gradient(to right, #3b82f6, #8b5cf6);
+    color: white;
+}
+
+/* Hover */
+#theme-btn:hover {
+    transform: translateY(-2px);
+    opacity: 0.95;
+}
+
+/* =========================
+   CARD
+========================= */
+
+.card {
+    padding: 32px;
+    border-radius: 24px;
+
+    transition: all 0.4s ease;
+}
+
+/* Light Card */
+.light-theme .card {
+    background: rgba(255,255,255,0.85);
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* Dark Card */
+.dark-theme .card {
+    background: rgba(255,255,255,0.06);
+
+    border: 1px solid rgba(255,255,255,0.08);
+
+    backdrop-filter: blur(14px);
+
+    box-shadow:
+        0 10px 40px rgba(0,0,0,0.35),
+        0 0 30px rgba(59,130,246,0.12);
+}
+
+/* =========================
+   TITLE
+========================= */
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 16px;
+}
+
+/* Gradient Text in Dark Mode */
+.dark-theme h1 {
+    background: linear-gradient(to right,
+        #60a5fa,
+        #a78bfa);
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* =========================
+   PARAGRAPH
+========================= */
+
+p {
+    margin-bottom: 24px;
+    line-height: 1.7;
+}
+
+/* =========================
+   TEXTAREA
+========================= */
+
+textarea {
+    width: 100%;
+    height: 220px;
+
+    padding: 18px;
+
+    border-radius: 18px;
+
+    resize: vertical;
+    outline: none;
+
+    font-size: 16px;
+
+    transition: all 0.3s ease;
+}
+
+/* Light Mode Textarea */
+.light-theme textarea {
+    background: white;
+
+    border: 2px solid #dbeafe;
+
+    color: #111827;
+}
+
+/* Dark Mode Textarea */
+.dark-theme textarea {
+    background: rgba(255,255,255,0.05);
+
+    border: 1px solid rgba(255,255,255,0.12);
+
+    color: white;
+}
+
+/* Focus Effect */
+textarea:focus {
+    border-color: #3b82f6;
+
+    box-shadow:
+        0 0 0 4px rgba(59,130,246,0.15);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 640px) {
+
+    .card {
+        padding: 24px;
+    }
+
+    h1 {
+        font-size: 1.6rem;
+    }
+
+    textarea {
+        height: 180px;
+    }
+}
